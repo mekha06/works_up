@@ -1,0 +1,63 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f7f7fb;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background: #e6e6fa;
+    padding: 20px;
+}
+
+.nav-buttons {
+    margin: 20px;
+}
+
+.nav-buttons button {
+    background: #dcd6f7;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.task-form,
+.task-list,
+.info-tab {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 65%;
+    border-radius: 12px;
+}
+
+input {
+    padding: 8px;
+    margin: 8px;
+    width: 40%;
+}
+
+button {
+    padding: 10px 20px;
+    background: #b8c0ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.popup {
+    background: #fde2e4;
+    padding: 15px;
+    margin: 15px auto;
+    width: 70%;
+    border-radius: 10px;
+    display: none;
+}

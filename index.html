@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Work's Up!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- AI Technical Fact Popup -->
+    <div id="factPopup" class="popup"></div>
+
+    <header>
+        <h1>Academic Planner</h1>
+        <p>Plan smart. Stress less.</p>
+    </header>
+
+    <!-- Category Buttons -->
+    <div class="nav-buttons">
+        <button onclick="setCategory('Assignment')">Assignments</button>
+        <button onclick="setCategory('Classwork')">Classworks</button>
+        <button onclick="setCategory('Seminar')">Seminars</button>
+        <button onclick="setCategory('Test')">Test Papers</button>
+        <button onclick="setCategory('Exam')">Exams</button>
+        <button onclick="setCategory('Project')">Projects</button>
+    </div>
+
+    <!-- Task Input -->
+    <section class="task-form">
+        <h2 id="categoryTitle">Add Task</h2>
+        <input type="text" id="taskName" placeholder="Task name">
+        <input type="date" id="dueDate">
+        <button onclick="addTask()">Add Task</button>
+    </section>
+
+    <!-- Pending Tasks -->
+    <section class="task-list">
+        <h2>⏳ Pending Tasks</h2>
+        <ul id="taskContainer"></ul>
+    </section>
+
+    <!-- AI News Section -->
+    <section class="info-tab">
+        <h2>📢 Internships & Workshops</h2>
+        <ul id="newsList">Loading opportunities...</ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
